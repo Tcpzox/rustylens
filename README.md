@@ -72,7 +72,7 @@ To produce the store package locally:
 
 ## Release
 
-`.github/workflows/release.yml` tests every push and pull request. Pushing a tag `vX.Y.Z` whose version matches `Cargo.toml` builds the x64 package on `windows-latest` and attaches `rustylens-X.Y.Z-x64.zip`, `rustylens-256.png` and `addons-entry.json` to that tag's GitHub release as `github-actions[bot]`. The workflow also prints and attaches `addons-entry.json`; copy that entry's URLs, byte count and SHA-256 into `addons.json`, since the ZIP's digest comes from the CI asset and differs from a local build.
+`.github/workflows/release.yml` tests every push and pull request. Pushing a tag `vX.Y.Z` whose version matches `Cargo.toml` builds the x64 package on `windows-latest` and attaches `rustylens-X.Y.Z-x64.zip`, `rustylens-256.png` and `addons-entry.json` to that tag's GitHub release as `github-actions[bot]`. The workflow also prints and attaches `addons-entry.json`; copy that entry's URLs, byte count and SHA-256 into `addons.json`, since the ZIP's digest comes from the CI asset and differs from a local build. When the repository has a `VT_API_KEY` Actions secret (a VirusTotal API key), the release job uploads the finished ZIP to VirusTotal and adds the report link to the release notes and job summary; without the secret that step is skipped.
 
 ## Tested
 
