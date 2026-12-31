@@ -68,7 +68,7 @@ To produce the store package locally:
 .\package.ps1 -Repo Tcpzox/rustylens
 ```
 
-`dist\rustylens-0.1.0-x64.zip` contains `rustylens.exe` at its top level. The script also writes `dist\rustylens-256.png` and `dist\addons-entry.json`, with the finished ZIP's byte count and SHA-256.
+`dist\rustylens-0.1.1-x64.zip` contains `rustylens.exe` at its top level. The script also writes `dist\rustylens-256.png` and `dist\addons-entry.json`, with the finished ZIP's byte count and SHA-256.
 
 ## Release
 

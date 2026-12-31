@@ -1,6 +1,6 @@
 [package]
 name = "rustylens"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 rust-version = "1.85"
 description = "A local file inspector for rustyfiles: checksums, download marks, alternate streams, lockers and a peek inside."
@@ -19,7 +19,6 @@ windows-sys = { version = "0.101", features = [
     "Win32_Globalization",
     "Win32_Graphics_Dwm",
     "Win32_Graphics_Gdi",
-    "Win32_NetworkManagement_IpHelper",
     "Win32_Security",
     "Win32_Storage_FileSystem",
     "Win32_System_DataExchange",
